@@ -28,6 +28,6 @@ print("Hello!")
 [我的作品](projects/demo.md)
 
 
-![作品照片](images/demo.png)
+![作品照片](images/demo.png)  
 <img src="images/demo.png"
 width="300" alt="作品照片">
