@@ -12,17 +12,6 @@
 ### 個人特色
 你好，我是王勇翔（阿翔），目前就讀於 [淡江大學](https://www.tku.edu.tw) 資訊傳播學系二年級。平時喜歡結合傳播、視覺介面與程式開發，從零開始把生活中的想法做成實際可用的工具與小作品。在介面設計上偏好極簡與毛玻璃（Frosted / Liquid Glass）風格，重視操作流暢度與細節。
 
-```python
-def introduce():
-    name = "王勇翔 (ONG YONG SIANG / 阿翔)"
-    major = "淡江大學 資訊傳播學系"
-    print(f"Hello! 我是 {name}，目前就讀於 {major}。")
-
-introduce()
-```
-
----
-
 ## 🎓 教育背景 | Education
 
 | 期間 | 學校與科系 | 備註 |
