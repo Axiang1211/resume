@@ -1,1 +1,1 @@
-[回到主頁](test.md)
+[回到主頁](resume/test.md)
